@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ProEA for agents is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://proea.app/
+ProEA is a trading‑software shop offering TradingView Pine Script indicators, MT5 expert advisors, a self‑hosted trade journal, and PDF guides, most sold via one‑time payment. It provides source code and tools for traders to customize and automate strategies, with a focus on transparency and community support. The platform also offers a suite of AI‑assisted tools, a marketplace for custom scripts, and comprehensive documentation. Customers can access a developer portal for API integration, view pricing plans, and read the privacy policy and terms of service hosted on the same domain.
+
+**Areas:** Pine Scripts · TradingView tools · AI pricing · Trade journal · Trading indicators
+
+## ProEA for agents on APIs.io
+
+Everything profiled for ProEA for agents is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/proea-app/](https://apis.io/providers/proea-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ProEA MCP API](https://apis.io/apis/proea-app/proea-mcp-api/) — ProEA trading tools for AI assistants (MCP server) providing calculations, backtests, indicator values, trade journal stats, risk analysis, and market data…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ProEA for agents Domain Security](https://apis.io/security/proea-app/proea-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ProEA for agents Plans Pricing](https://apis.io/plans/proea-app/proea-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://proea.app/)
+- [Getting started](https://proea.app/en/tools/bitunix-super-alert-tradingview-setup)
+- [Pricing](https://proea.app/en/pricing)
+- [Changelog](https://proea.app/en/changelog)
+- [Blog](https://proea.app/en/blog)
+- [Trust centre](https://proea.app/en/trust)
+- [Terms of service](https://proea.app/en/legal/terms)
+- [Privacy policy](https://proea.app/en/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 27.7** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 65.5 |
+
+**Agent readiness 9.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/proea-app/](https://apis.io/providers/proea-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ProEA for agents: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/proea-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
